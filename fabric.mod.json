@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "baseraid",
+  "version": "${version}",
+  "name": "BaseRaid",
+  "description": "TNT-only base protection and raiding, pumpkin helmet restriction, player interrogation and loot transfer.",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["dev.baseraid.BaseRaidMod"]
+  },
+  "mixins": ["baseraid.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
